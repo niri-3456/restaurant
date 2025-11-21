@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Contact — Delicio</title>
+	<link rel="stylesheet" href="styles.css" />
+	<style>body{background:var(--bg)}</style>
+</head>
+<body>
+	<header class="site-header">
+		<div class="container">
+			<a class="logo" href="index.html">Delicio</a>
+					<nav class="nav">
+						<a href="menu.html">Menu</a>
+						<a href="index.html#about">About</a>
+						<a href="blog.html">Blog</a>
+						<a href="contact.html">Contact</a>
+					</nav>
+		</div>
+	</header>
+
+	<main class="container section">
+		<h2 class="section-title">Contact & Reservations</h2>
+		<div class="form-card">
+			<form action="#" method="POST">
+				<div class="form-row">
+					<div class="field">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" placeholder="Your name" required />
+					</div>
+					<div class="field">
+						<label for="phone">Phone</label>
+						<input id="phone" name="phone" type="tel" placeholder="(555) 555-5555" />
+					</div>
+					<div class="field input-full">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" placeholder="you@example.com" required />
+					</div>
+					<div class="field input-full">
+						<label for="message">Message / Reservation details</label>
+						<textarea id="message" name="message" placeholder="Date, time, party size..." required></textarea>
+					</div>
+				</div>
+				<p style="text-align:right;margin-top:12px">
+					<button class="btn-submit" type="submit">Send Request</button>
+				</p>
+			</form>
+
+			<div class="map-placeholder">
+				<div>
+					<strong>Map placeholder</strong>
+					<p style="margin:6px 0;color:var(--muted)">Replace with an embedded Google Map or image</p>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; <span id="year"></span> Delicio — All rights reserved.</p>
+			<p>123 Main Street, Your City · (555) 555-5555</p>
+		</div>
+	</footer>
+
+	<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

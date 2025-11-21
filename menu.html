@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Delicio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">Delicio</a>
+      <nav class="nav">
+        <a href="menu.html">Menu</a>
+        <a href="index.html#about">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h2 class="section-title">Our Menu</h2>
+
+    <section class="section">
+      <h3>Starters</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://www.bing.com/th/id/OIP.EqQ-crmMwM0DxxOVNoIDAAHaE8?w=283&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Bruschetta" />
+          <h4>Bruschetta</h4>
+          <p>Toasted sourdough, tomato, basil, garlic.</p>
+          <p class="price">$6</p>
+        </article>
+        <article class="card">
+          <img src="https://th.bing.com/th/id/OIP.qkdlEjDKqB1c0Vo8oK0HNwHaHa?w=208&h=208&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Greek Salad" />
+          <h4>Greek Salad</h4>
+          <p>Cucumber, tomato, olives, feta, lemon vinaigrette.</p>
+          <p class="price">$8</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Mains</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Cheeseburger.jpg" alt="Classic Cheeseburger" />
+          <h4>Classic Cheeseburger</h4>
+          <p>100% beef, cheddar, house pickles, fries.</p>
+          <p class="price">$12</p>
+        </article>
+        <article class="card">
+          <img src="https://www.bing.com/th/id/OIP.p7Yk32-sJzmE5keNbDXcgwHaLH?w=161&h=211&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" alt="Grilled Salmon" />
+          <h4>Grilled Salmon</h4>
+          <p>Lemon butter, seasonal greens.</p>
+          <p class="price">$18</p>
+        </article>
+        <article class="card">
+          <img src="https://th.bing.com/th/id/OIP.Qf4Q8DUypnrXvTW-fi3FmwAAAA?w=208&h=305&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Pasta" />
+          <h4>Spaghetti Pomodoro</h4>
+          <p>San Marzano tomatoes, basil, parmesan.</p>
+          <p class="price">$13</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h3>Desserts & Drinks</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="https://th.bing.com/th/id/OIP.94_bxmgqgSuuF_QPpCjkswHaJQ?w=208&h=260&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tiramisu" />
+          <h4>Tiramisu</h4>
+          <p>Espresso-soaked ladyfingers, mascarpone cream.</p>
+          <p class="price">$7</p>
+        </article>
+        <article class="card">
+          <img src="https://th.bing.com/th/id/OIP.-OY3O5cmKI-r67YAE78qxgHaFS?w=266&h=190&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Coffee" />
+          <h4>Macrons</h4>
+          <p>Single origin, freshly brewed.</p>
+          <p class="price">$3</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Delicio — All rights reserved.</p>
+      <p>123 Main Street, Your City · (555) 555-5555</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
